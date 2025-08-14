@@ -1,0 +1,120 @@
+/* Product card */
+.item {
+  background: #665434;
+  border: 1px solid #665434;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  overflow: hidden;
+  align-items: center;
+  position: relative; /* allows .badge to position */
+}
+
+/* Hover lift */
+.item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(20, 20, 20, 0.08);
+}
+
+/* Image area */
+.item img {
+  width: 80%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #d7cfc4;
+}
+
+/* Product name */
+.item > p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff; /* improved contrast */
+  margin: 0;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Price area layout */
+.item-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.item-prices .new-price,
+.item-prices span.new-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffcc80; /* matches warm theme */
+}
+
+.item-price-old,
+.item-prices .old-price {
+  font-size: 14px;
+  color: #ccc;
+  text-decoration: line-through;
+}
+
+/* Badge for discount */
+.item .badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #e53935;
+  color: #fff;
+  font-size: 12px;
+  padding: 6px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* Popular section */
+.popular {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-direction: column;
+  height: 90vh;
+}
+
+.popular h1 {
+  color: rgb(77, 73, 73);
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.popular hr {
+  width: 200px;
+  height: 6px;
+  border-radius: 10px;
+  background-color: bisque;
+}
+
+.popular-item {
+  margin-top: 50px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap; /* makes it responsive */
+  justify-content: center;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .item img {
+    height: 160px;
+  }
+
+  .item > p {
+    font-size: 14px;
+  }
+
+  .item-prices .new-price {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,83 @@
+.newsletter {
+  background: linear-gradient(rgb(215, 196, 159));
+  padding: 60px 8%;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin: 80px 0;
+}
+
+.newsletter-content h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #3e3c3b;
+  margin-bottom: 15px;
+}
+
+.newsletter-content p {
+  font-size: 18px;
+  color: #3e3c3b;
+  margin-bottom: 25px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  padding: 14px 20px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  outline: none;
+  width: 300px;
+  max-width: 100%;
+}
+
+.newsletter-form button {
+  padding: 14px 28px;
+  background-color: #4f3a23;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: #7b5122;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .newsletter {
+    padding: 40px 5%;
+  }
+
+  .newsletter-content h1 {
+    font-size: 28px;
+  }
+
+  .newsletter-content p {
+    font-size: 16px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+}
